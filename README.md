@@ -23,8 +23,6 @@ Game developer and technical artist in Grand Rapids, Michigan. I run **Rotten Se
 | [broken-provinces-dark-shadows](https://github.com/CDickensonGMaker/broken-provinces-dark-shadows) | Regiment battle engine, battle AI, campaign layer and a scripted Blender unit pipeline (Godot 4.7) |
 | [broken-provinces-rpg](https://github.com/CDickensonGMaker/broken-provinces-rpg) | Earlier version of a PS1-style open world action RPG, now being reworked (Godot 4.7) |
 | [Terrain-Engine](https://github.com/CDickensonGMaker/Terrain-Engine) | This is the earlier standalone terrain lab. It has been reworked several times since: the current version builds playable maps from real-world elevation data in Tour of Hell, and Broken Provinces: Dark Shadows uses its procedural terrain for battle maps. |
-| [oracle-solo-rpg-gm](https://github.com/CDickensonGMaker/oracle-solo-rpg-gm) | Python desktop app that runs solo tabletop RPGs and plays wargame opponents |
-| [COMBAT-Card-Game](https://github.com/CDickensonGMaker/COMBAT-Card-Game) | Browser card game prototype with an AI opponent, one HTML file |
 | [gdscript-lsp](https://github.com/CDickensonGMaker/gdscript-lsp) | Claude Code plugin that feeds the Godot editor's GDScript errors back to Claude |
 
 ## How I work
@@ -48,8 +46,4 @@ I build with Claude Code as a production team. The setup has three zones:
 
 ## Skills
 
-Godot 4 / GDScript · Blender · Python · Claude Code + MCP · Git / Git LFS · Game AI
-
-## Art
-
-I also draw album art for metal bands: 20 credited releases on Metal Archives.
+Godot 4 / GDScript · Blender · Python for Blender scripting · Claude Code + MCP · Git / Git LFS · Game AI
