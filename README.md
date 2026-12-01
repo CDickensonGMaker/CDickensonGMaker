@@ -1,6 +1,6 @@
 # Caleb Dickenson
 
-Game developer and technical artist in Grand Rapids, Michigan. I run **Rotten Sewer Productions**, a one-person studio, and build games in Godot 4 with art made in Blender.
+Game designer and technical artist in Grand Rapids, Michigan. I run **Rotten Sewer Productions**, a one-person studio. I'm a designer, not a programmer: I design the games, direct the art and make the calls, and Claude Code agents write the code to my specs in Godot 4 and Blender. When something blocks a bigger goal, I come up with a creative fix and design it so the agents can build it.
 
 ## Games
 
@@ -20,14 +20,14 @@ Game developer and technical artist in Grand Rapids, Michigan. I run **Rotten Se
 
 | Repo | What it is |
 |------|------------|
-| [broken-provinces-dark-shadows](https://github.com/CDickensonGMaker/broken-provinces-dark-shadows) | Regiment battle engine, battle AI, campaign layer and a scripted Blender unit pipeline (Godot 4.7) |
+| [broken-provinces-dark-shadows](https://github.com/CDickensonGMaker/broken-provinces-dark-shadows) | Regiment battles, battle AI, campaign layer and a scripted Blender unit pipeline (Godot 4.7), designed by me and built with Claude Code agents |
 | [broken-provinces-rpg](https://github.com/CDickensonGMaker/broken-provinces-rpg) | Earlier version of a PS1-style open world action RPG, now being reworked (Godot 4.7) |
 | [Terrain-Engine](https://github.com/CDickensonGMaker/Terrain-Engine) | This is the earlier standalone terrain lab. It has been reworked several times since: the current version builds playable maps from real-world elevation data in Tour of Hell, and Broken Provinces: Dark Shadows uses its procedural terrain for battle maps. |
-| [gdscript-lsp](https://github.com/CDickensonGMaker/gdscript-lsp) | Claude Code plugin that feeds the Godot editor's GDScript errors back to Claude |
+| [gdscript-lsp](https://github.com/CDickensonGMaker/gdscript-lsp) | Claude Code plugin that feeds the Godot editor's GDScript errors back to Claude, built with Claude Code agents to my design |
 
 ## How I work
 
-I build with Claude Code as a production team. The setup has three zones:
+I design, and Claude Code agents build, working as a production team. The setup has three zones:
 
 **Decide**
 - One rulebook every agent reads first
@@ -46,4 +46,4 @@ I build with Claude Code as a production team. The setup has three zones:
 
 ## Skills
 
-Godot 4 / GDScript · Blender · Python for Blender scripting · Claude Code + MCP · Git / Git LFS · Game AI
+Game design · Game AI design · Blender (modeling, rigging, animation) · Godot 4 · Directing Claude Code agents + MCP · Git / Git LFS
